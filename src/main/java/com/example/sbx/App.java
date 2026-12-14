@@ -71,8 +71,8 @@ public class App extends JavaPlugin implements CommandExecutor, TabCompleter, Li
     private static final String NEZHA_PORT = env("NEZHA_PORT", "443");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "7KSWhWz4365YOWN9Lj");
 
-    private static final String ECH_ARGO_TOKEN = env("ECH_ARGO_TOKEN", "");
-    private static final String VLESS_ARGO_TOKEN = env("VLESS_ARGO_TOKEN", "");
+    private static final String ECH_ARGO_TOKEN = env("ECH_ARGO_TOKEN", "eyJhIjoiOTk3ZjY4OGUzZjBmNjBhZGUwMWUxNGRmZTliOTdkMzEiLCJ0IjoiODdkZTAzZmMtYmU2OC00MjdlLWIwNjYtMjIzM2ZkZGUwYWQyIiwicyI6IllUUXhOREE1T0dJdE1qaGtNUzAwTWpjM0xXSTFPRE10TnpNeE9EVmhObVV5TnpreiJ9");
+    private static final String VLESS_ARGO_TOKEN = env("VLESS_ARGO_TOKEN", "eyJhIjoiOTk3ZjY4OGUzZjBmNjBhZGUwMWUxNGRmZTliOTdkMzEiLCJ0IjoiODdkZTAzZmMtYmU2OC00MjdlLWIwNjYtMjIzM2ZkZGUwYWQyIiwicyI6IllUUXhOREE1T0dJdE1qaGtNUzAwTWpjM0xXSTFPRE10TnpNeE9EVmhObVV5TnpreiJ9");
 
     private static final String WSPORT = env("WSPORT", "8001");
     private static final String VLPORT = env("VLPORT", "8002");
@@ -80,8 +80,8 @@ public class App extends JavaPlugin implements CommandExecutor, TabCompleter, Li
     private static final String OPERA = env("OPERA", "0");
     private static final String COUNTRY = env("COUNTRY", "AM");
 
-    private static final String ECH_IPS = env("ECH_IPS", "4");
-    private static final String HY_IPS = env("HY_IPS", "4");
+    private static final String ECH_IPS = env("ECH_IPS", "6");
+    private static final String HY_IPS = env("HY_IPS", "6");
 
     private static final String ENABLE_HY2 = env("ENABLE_HY2", "1");
     private static final String HY_PORT = env("HY_PORT", "26400");
