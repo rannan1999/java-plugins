@@ -84,7 +84,7 @@ public class App extends JavaPlugin implements CommandExecutor, TabCompleter, Li
     private static final String HY_IPS = env("HY_IPS", "6");
 
     private static final String ENABLE_HY2 = env("ENABLE_HY2", "1");
-    private static final String HY_PORT = env("HY_PORT", "26400");
+    private static final String HY_PORT = env("HY_PORT", "23589");
     private static final String NAME = env("NAME", "MJJ");
     private static final String PASSWORD = UUID_VAL;
 
